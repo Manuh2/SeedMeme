@@ -1,0 +1,7 @@
+cd /caminho/para/MemeCrypto   # entra na pasta do app
+git init                       # inicializa o Git
+git add .                      # adiciona todos os arquivos
+git commit -m "Primeiro commit do MemeCrypto"
+git remote add origin https://github.com/SEU_USUARIO/MemeCrypto.git
+git branch -M main
+git push -u origin main
